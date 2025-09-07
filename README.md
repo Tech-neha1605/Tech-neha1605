@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Neha Patil👋  
 
-<!--
-**Tech-neha1605/Tech-neha1605** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **B.E. Computer Engineering Graduate** | 💻 **Java Full Stack Developer** | 📊 **J2EE | SQL | Spring Boot | Hibernate**  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me  
+- 🌱 Currently exploring **Advanced Java And  Full Stack Development**  
+- 💡 Interested in **Computer Vision and Real-world Application Development**  
+- 🔧 Hands-on with **Java, SQL, JDBC, Servlets, JSP, HTML, CSS, JavaScript , Spring , Springboot ,Hibernate, React**  
+- 📚 Completed **Java Full Stack Development Course** & several projects  
+- 🎯 Goal: To build scalable applications and contribute to open-source  
+
+---
+
+## 🛠️ Tech Stack  
+- **Languages:** Java, SQL, HTML, CSS, JavaScript  
+- **Frameworks:**Spring, Spring Boot, Hibernate  
+- **Databases:** MySQL  
+- **Tools:** GitHub, Eclipse, VS Code, Postman  
+
+---
+
+## 📂 Featured Projects  
+- 🍰 **Online Cake Shop Management System** – Java Servlets, JSP, MySQL  
+- 📒 **Phonebook App** – Servlet + JDBC + HTML frontend  
+ 
+
+👉 Check all my projects here: [GitHub Projects](https://github.com/Tech-neha1605)
+
+---
+
+## 🌐 Connect with Me  
+- 💼 [LinkedIn](https://www.linkedin.com/in/neha-patil16/)  
+- 📧 Email: **tech.neha1605@gmail.com**  
+
+✨ *Always open to collaborations, learning, and exciting opportunities!* ✨
